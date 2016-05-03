@@ -14,6 +14,7 @@
  * spark
    * ml
  * macros
+ * tools
 * IO
   * database
   * files
