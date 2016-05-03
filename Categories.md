@@ -1,7 +1,13 @@
+* algorithm
+  * graph
+  * math
+  * datastructures
 * format
  * json
  * xml
+ * codecs
 * ecosystems
+ * security
  * web
    * frameworks
    * scalajs
@@ -9,7 +15,7 @@
    * ml
  * macros
 * IO
-  * data/databases
+  * database
   * files
   * networking
    * tcp
