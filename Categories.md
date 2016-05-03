@@ -1,18 +1,19 @@
 * format
  * json
  * xml
-* scalajs
-* spark
-  * ml
+* ecosystems
+ * scalajs
+ * spark
+   * ml
+ * macros
 * IO
+  * data/databases
   * files
   * networking
    * tcp
      * http
 * paradigms
  * fp
+ * concurrency
 * testing
 * logging
-* concurrency
-* data/databases
-* macros
