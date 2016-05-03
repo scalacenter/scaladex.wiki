@@ -1,5 +1,18 @@
-* http
-* json
+* format
+ * json
+ * xml
 * scalajs
 * spark
-  * breakdown
+  * ml
+* IO
+  * files
+  * networking
+   * tcp
+     * http
+* paradigms
+ * fp
+* testing
+* logging
+* concurrency
+* data/databases
+* macros
