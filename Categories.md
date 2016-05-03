@@ -3,8 +3,8 @@
  * xml
 * ecosystems
  * web
-  * scalajs
-  * frameworks
+   * scalajs
+   * frameworks
  * spark
    * ml
  * macros
