@@ -1,10 +1,12 @@
 ```scala
+case class Result(total: Long, libs: List[GAV])
 case class GAV(artifactId: String, groupId: String, version: String)
 
-// `/api/search?groupId=x&artifactId=y
-def search(groupId: Option[String], artifactId: Option[String]): List[GAV]
+// `/api/search?groupId=x&artifactId=y&start_pos=10
+// max 10 results per request
+def search(groupId: Option[String], artifactId: Option[String]): Result
 // `/api/latest?groupId=x&artifactId=y
-def latest(groupId: Option[String], artifactId: Option[String]): List[GAV]
+def latest(groupId: Option[String], artifactId: Option[String]): Result
 
 // artifact page: `/artifactId/groupId/version`
 // HTTP GET
