@@ -4,7 +4,7 @@
 * ecosystems
  * web
    * scalajs
-   * frameworks
+ * frameworks
  * spark
    * ml
  * macros
