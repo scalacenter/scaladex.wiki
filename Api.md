@@ -11,5 +11,6 @@ case class RequestedLibrary(artifact: Option[String], group: Option[String], ver
 */
 def search(lib: RequestedLibrary, options: Set[String] = Set()): List[Library]
 def latestVersion(lib: RequestedLibrary): Option[Library] // None if ambiguous
-def url(lib: RequestedLibrary): Option[String] // None if ambiguous
 ```
+
+artifact page: `/artifactId/groupId/version`
