@@ -1,8 +1,11 @@
 ```scala
 case class GAV(artifactId: String, groupId: String, version: String)
-case class Request(groupId: Option[String], artifactId: Option[String])
-def search(req: Request): List[GAV]
-def latest(req: Request): List[GAV]
+
+// `/api/search?groupId=x&artifactId=y
+def search(groupId: Option[String], artifactId: Option[String]): List[GAV]
+// `/api/latest?groupId=x&artifactId=y
+def latest(groupId: Option[String], artifactId: Option[String]): List[GAV]
+
 // artifact page: `/artifactId/groupId/version`
 ```
 
