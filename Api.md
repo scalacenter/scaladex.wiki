@@ -2,15 +2,16 @@
 case class Result(total: Long, libs: List[GAV]) // Int?
 case class GAV(groupId: String, artifactId: String, version: String)
 
-// `/api/search?groupId=x&artifactId=y&start_pos=10
+// HTTP GET `/api/search?groupId=x&artifactId=y&start_pos=10`
 // max 10 results per request
 def search(groupId: Option[String], artifactId: Option[String]): Result
-// `/api/latest?groupId=x&artifactId=y
+// `/api/latest?groupId=x&artifactId=y`
 def latest(groupId: Option[String], artifactId: Option[String]): Result
 
-// artifact page: `/artifactId/groupId/version`
-// HTTP GET
+// Example:
 // /api/search?artifactId=akka
 // /api/latest?groupId=typesafe&artifactId=akka
+
+// url of artifact page: `/artifactId/groupId/version`
 ```
 
