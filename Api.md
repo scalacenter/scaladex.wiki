@@ -1,6 +1,6 @@
 ```scala
-case class Result(total: Long, libs: List[GAV])
-case class GAV(artifactId: String, groupId: String, version: String)
+case class Result(total: Long, libs: List[GAV]) // Int?
+case class GAV(groupId: String, artifactId: String, version: String)
 
 // `/api/search?groupId=x&artifactId=y&start_pos=10
 // max 10 results per request
