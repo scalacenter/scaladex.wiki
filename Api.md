@@ -1,6 +1,6 @@
 ## Domain
 
-* Project (typelevel/cats <=> Github Repo)
+* Project (typelevel/cats)
 * Artifact (typelevel/cats-core)
 * Release (typelevel/cats-core, version 0.6.0, for scalajs 0.6)
 
