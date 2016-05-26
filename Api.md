@@ -1,17 +1,10 @@
+## Domain
+
+* Project (typelevel/cats <=> Github Repo)
+* Artifact (typelevel/cats-core)
+* Release (typelevel/cats-core, version 0.6.0, for scalajs 0.6)
+
 ```scala
-case class Result(total: Long, libs: List[GAV]) // Int?
-case class GAV(groupId: String, artifactId: String, version: String)
-
-// HTTP GET `/api/search?groupId=x&artifactId=y&start_pos=10`
-// max 10 results per request
-def search(groupId: Option[String], artifactId: Option[String]): Result
-// `/api/latest?groupId=x&artifactId=y`
-def latest(groupId: Option[String], artifactId: Option[String]): Result
-
-// Example:
-// /api/search?artifactId=akka
-// /api/latest?groupId=typesafe&artifactId=akka
-
-// url of artifact page: `/artifactId/groupId/version`
+def latest(reference: Artifact.Reference): Release.Reference
+def search(query: String, start: Page = 0): (Pagination, List[Project])
 ```
-
