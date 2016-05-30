@@ -6,5 +6,5 @@
 
 ```scala
 def latest(reference: Artifact.Reference): Release.Reference
-def search(query: String, start: Page = 0): (Pagination, List[Project])
+def find(query: String, start: Page = 0): (Pagination, List[Project])
 ```
