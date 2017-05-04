@@ -5,7 +5,7 @@
 We currently only support Bintray and Maven Central partially via JCenter. JCenter will be able to find artifacts on Maven Central that was previously resolved for a developper (think repository proxy). You can try to resolve your project artifacts via the [JCenter repository](http://jcenter.bintray.com/). For example with sbt:
 
 ```scala
-resolvers := Resolver.jcenterRepo
+resolvers := Seq(Resolver.jcenterRepo)
 libraryDependencies += "com.example" %% "foo" % "1.2.3"
 ```
 
